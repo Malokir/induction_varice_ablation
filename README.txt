@@ -1,0 +1,1 @@
+Ce travail de recherche a été réalisé dans le cadre de la filière Métiers de la Recherche à CentraleSupélec, et en collaboration avec le laboratoire Geeps de Paris-Saclay. Le rapport conclue un travail de deux semaines sur le sujet.
